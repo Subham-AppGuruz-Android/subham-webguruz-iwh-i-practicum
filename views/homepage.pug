@@ -1,0 +1,21 @@
+doctype html
+html
+    head
+        title= `${title}`
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        h1 Companies
+        a(href="/update-cobj") Add to this table
+        table
+            thead
+                tr
+                    th Name
+                    th Bio
+                    th Category
+            tbody
+                each company in data
+                    tr
+                        td #{company.properties.name}
+                        td #{company.properties.bio}
+                        td #{company.properties.category}
