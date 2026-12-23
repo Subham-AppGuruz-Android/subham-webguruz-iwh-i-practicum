@@ -1,0 +1,19 @@
+doctype html
+html
+    head
+        title= `${title}`
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        h1 Create a Company
+        .form-wrapper
+            form(action="/update-cobj", method="POST")
+                label(for="name") Name
+                input(type="text", name="name", id="name", required)
+                label(for="bio") Bio
+                input(type="text", name="bio", id="bio")
+                label(for="category") Category
+                input(type="text", name="category", id="category")
+                input(type="submit", value="Submit")
+        p
+            a(href="/") Return to the homepage
